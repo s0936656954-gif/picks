@@ -29,14 +29,13 @@
     *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
 
     body {
-      font-family: 'Lora', 'PingFang TC', 'Microsoft JhengHei', serif;
+      font-family: 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif;
       min-height: 100vh;
-      background-color: #F5F5F1;
-      cursor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='28' height='28' viewBox='0 0 24 24' fill='none' stroke='%235f624e' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='9' cy='21' r='1.5' fill='%235f624e'/%3E%3Ccircle cx='20' cy='21' r='1.5' fill='%235f624e'/%3E%3Cpath d='M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6'/%3E%3C/svg%3E") 0 0, auto;
+      background-color: #ffffff;
     }
 
     a, button {
-      cursor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='28' height='28' viewBox='0 0 24 24' fill='none' stroke='%238A470F' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='9' cy='21' r='1.5' fill='%238A470F'/%3E%3Ccircle cx='20' cy='21' r='1.5' fill='%238A470F'/%3E%3Cpath d='M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6'/%3E%3C/svg%3E") 0 0, pointer;
+      cursor: pointer;
     }
 
     /* ══════════════════════════
@@ -47,7 +46,7 @@
       top: 0; left: 0; right: 0;
       z-index: 200;
       background: #fff;
-      border-bottom: 1px solid #e8e4de;
+      border-bottom: 1px solid #e8e8e8;
       padding: 10px 16px;
       display: flex;
       align-items: center;
@@ -58,7 +57,7 @@
       width: 36px;
       height: 36px;
       border-radius: 50%;
-      border: 2px solid #8A470F;
+      border: 2px solid #111111;
       background-image: url('vatar.jpg.jpg');
       background-size: 110%;
       background-position: 50% 38%;
@@ -93,17 +92,18 @@
       display: flex;
       align-items: center;
       gap: 5px;
-      background: #8A470F;
+      background: #111111;
       color: #fff;
       border: none;
-      border-radius: 6px;
-      padding: 7px 12px;
-      font-size: 0.78rem;
-      font-weight: 700;
-      font-family: sans-serif;
+      border-radius: 20px;
+      padding: 7px 14px;
+      font-size: 0.75rem;
+      font-weight: 500;
+      font-family: 'Noto Sans TC', sans-serif;
       text-decoration: none;
       white-space: nowrap;
       flex-shrink: 0;
+      letter-spacing: 0.03em;
     }
 
     /* ══════════════════════════
@@ -125,17 +125,18 @@
       display: flex;
       flex-direction: column;
       align-items: center;
-      padding: 24px 24px 14px;
-      gap: 7px;
-      background: #EAEAE6;
+      padding: 24px 24px 20px;
+      gap: 8px;
+      background: #ffffff;
+      border-bottom: 1px solid #ebebeb;
     }
 
     .avatar-wrap {
       width: 82px;
       height: 82px;
       border-radius: 50%;
-      padding: 3px;
-      background: linear-gradient(135deg, #8A470F, #C4A26A, #8A470F);
+      padding: 2px;
+      background: #111111;
     }
 
     .avatar {
@@ -146,44 +147,43 @@
       background-size: 130%;
       background-position: 50% 35%;
       background-repeat: no-repeat;
-      border: 3px solid #EAEAE6;
+      border: 3px solid #ffffff;
     }
 
     .profile-name {
-      font-family: 'Noto Serif TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif;
-      font-size: 1.9rem;
-      font-weight: 400;
-      color: #5f624e;
-      letter-spacing: 2px;
+      font-family: 'Noto Serif TC', serif;
+      font-size: 1.75rem;
+      font-weight: 300;
+      color: #111111;
+      letter-spacing: 4px;
       margin-top: 4px;
     }
 
     .profile-handle {
       font-size: 0.78rem;
-      color: #9da6a3;
+      color: #999999;
       letter-spacing: 1px;
       font-style: italic;
     }
 
     .profile-rule {
-      width: 40px;
-      height: 2px;
-      background: #8A470F;
-      border-radius: 2px;
-      margin: 4px 0;
+      width: 24px;
+      height: 1px;
+      background: #111111;
+      margin: 6px 0;
     }
 
     .profile-bio {
       text-align: center;
-      color: #5f624e;
+      color: #555555;
       line-height: 2;
-      font-size: 0.85rem;
-      font-family: 'Noto Serif TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif;
+      font-size: 0.82rem;
+      font-family: 'Noto Sans TC', 'PingFang TC', sans-serif;
     }
 
     .profile-bio .marker {
       font-size: 0.75rem;
-      color: #9da6a3;
+      color: #999999;
       letter-spacing: 1px;
     }
 
@@ -191,14 +191,14 @@
       margin-top: 14px;
       font-style: italic;
       font-size: 0.82rem;
-      color: #5f624e;
+      color: #444444;
       opacity: 0.85;
     }
 
     .profile-bio .closing {
       font-size: 0.85rem;
       font-weight: 600;
-      color: #8A470F;
+      color: #111111;
     }
 
     /* ══════════════════════════
@@ -220,7 +220,7 @@
       align-items: center;
       gap: 12px;
       margin: 8px 0 2px;
-      color: #b7b397;
+      color: #c8c8c8;
     }
     .divider::before, .divider::after {
       content: '';
@@ -240,7 +240,7 @@
     .section-note {
       text-align: center;
       font-size: 0.7rem;
-      color: #9da6a3;
+      color: #999999;
       font-family: sans-serif;
       margin: -6px 0 14px;
     }
@@ -253,37 +253,37 @@
       gap: 14px;
       padding: 13px 16px;
       border-radius: 5px;
-      border: 1px solid #b7b397;
-      background: #fefefd;
+      border: 1px solid #c8c8c8;
+      background: #ffffff;
       text-decoration: none;
       transition: background 0.18s ease, border-color 0.18s ease, transform 0.15s ease, box-shadow 0.18s ease;
       cursor: pointer;
     }
 
     .link-btn:hover {
-      background: #e4e4dc;
-      border-color: #5f624e;
+      background: #f0f0f0;
+      border-color: #444444;
       transform: translateY(-2px);
-      box-shadow: 0 6px 20px rgba(95, 98, 78, 0.12);
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.12);
     }
 
     .link-btn:active {
       transform: translateY(0);
-      background: #d5d5cc;
+      background: #e0e0e0;
     }
 
     .btn-icon {
-      width: 38px;
-      height: 38px;
-      border-radius: 3px;
-      background: #5f624e;
+      width: 36px;
+      height: 36px;
+      border-radius: 4px;
+      background: #111111;
       display: flex;
       align-items: center;
       justify-content: center;
-      font-family: 'Playfair Display', serif;
-      font-size: 0.88rem;
-      font-weight: 600;
-      color: #e4e4dc;
+      font-family: 'Noto Sans TC', sans-serif;
+      font-size: 0.82rem;
+      font-weight: 500;
+      color: #ffffff;
       flex-shrink: 0;
     }
 
@@ -291,24 +291,24 @@
 
     .btn-title {
       display: block;
-      font-family: 'Lora', 'PingFang TC', serif;
-      font-size: 0.9rem;
-      font-weight: 600;
-      color: #5f624e;
-      letter-spacing: 0.5px;
+      font-family: 'Noto Sans TC', 'PingFang TC', sans-serif;
+      font-size: 0.88rem;
+      font-weight: 500;
+      color: #111111;
+      letter-spacing: 0.3px;
     }
 
     .btn-sub {
       display: block;
       font-size: 0.72rem;
-      color: #9da6a3;
+      color: #999999;
       margin-top: 2px;
       font-style: italic;
     }
 
     .btn-arrow {
       font-size: 1rem;
-      color: #b7b397;
+      color: #c8c8c8;
       font-family: 'Playfair Display', serif;
     }
 
@@ -323,10 +323,10 @@
     }
 
     .group-card {
-      background: #fefefd;
+      background: #ffffff;
       border-radius: 10px;
       overflow: hidden;
-      border: 1px solid #e8e4de;
+      border: 1px solid #e8e8e8;
       display: flex;
       flex-direction: column;
       transition: transform 0.15s ease, box-shadow 0.18s ease;
@@ -334,7 +334,7 @@
 
     .group-card:hover {
       transform: translateY(-2px);
-      box-shadow: 0 6px 20px rgba(95,98,78,0.12);
+      box-shadow: 0 6px 20px rgba(0,0,0,0.12);
     }
 
     .card-image {
@@ -380,7 +380,7 @@
       left: 50%;
       transform: translateX(-50%);
       background: rgba(255,255,255,0.92);
-      color: #5f624e;
+      color: #444444;
       border-radius: 20px;
       padding: 5px 13px;
       font-size: 0.7rem;
@@ -410,8 +410,8 @@
       align-items: center;
       gap: 4px;
       font-size: 0.64rem;
-      color: #5f624e;
-      background: #f0ede8;
+      color: #444444;
+      background: #f5f5f5;
       border-radius: 4px;
       padding: 3px 7px;
       font-family: sans-serif;
@@ -419,7 +419,7 @@
     }
 
     .card-date-badge.ended {
-      color: #9da6a3;
+      color: #999999;
       background: #efefed;
     }
 
@@ -436,7 +436,7 @@
       display: flex;
       flex-direction: column;
       align-items: center;
-      background: #B1BBBA;
+      background: #1a1a1a;
       border-radius: 5px;
       padding: 5px 2px 4px;
       min-width: 0;
@@ -459,7 +459,7 @@
     }
 
     .card-countdown.ended .cd-block {
-      background: #b7b397;
+      background: #c8c8c8;
     }
 
     /* ── Ended Item Row ── */
@@ -468,9 +468,9 @@
       align-items: center;
       gap: 12px;
       padding: 10px 12px;
-      background: #B1BBBA;
+      background: #1a1a1a;
       border-radius: 8px;
-      border: 1px solid #B1BBBA;
+      border: 1px solid #1a1a1a;
       text-decoration: none;
       transition: background 0.15s ease;
     }
@@ -493,7 +493,7 @@
     .ended-name {
       font-size: 0.8rem;
       font-weight: 600;
-      color: #9da6a3;
+      color: #999999;
       font-family: sans-serif;
       line-height: 1.3;
     }
@@ -501,7 +501,7 @@
     .ended-tag {
       display: inline-block;
       font-size: 0.6rem;
-      color: #8A470F;
+      color: #111111;
       background: rgba(138,71,15,0.12);
       padding: 2px 7px;
       border-radius: 10px;
@@ -515,8 +515,8 @@
       align-items: center;
       gap: 4px;
       font-size: 0.64rem;
-      color: #5f624e;
-      background: #e4e8e0;
+      color: #444444;
+      background: #f0f0f0;
       border-radius: 4px;
       padding: 4px 9px;
       font-family: sans-serif;
@@ -527,8 +527,8 @@
     .perm-badge:hover { background: #d5dcd1; color: #3a3a38; }
 
     /* ── Divider color ── */
-    .divider { color: #8a907e; }
-    .divider-text { color: #5f624e; font-weight: 600; }
+    .divider { color: #e0e0e0; }
+    .divider-text { color: #aaaaaa; font-weight: 400; font-family: 'Noto Sans TC', sans-serif; letter-spacing: 2px; }
 
     /* ── Group Buy Rows (no image) ── */
     .group-row {
@@ -536,17 +536,17 @@
       align-items: center;
       gap: 12px;
       padding: 12px 14px;
-      background: #fefefd;
-      border: 1px solid #e8e4de;
+      background: #ffffff;
+      border: 1px solid #e8e8e8;
       border-radius: 8px;
       text-decoration: none;
       transition: background 0.15s, transform 0.15s, box-shadow 0.18s;
     }
 
     .group-row:hover {
-      background: #f0ede8;
+      background: #f5f5f5;
       transform: translateY(-1px);
-      box-shadow: 0 4px 14px rgba(95,98,78,0.10);
+      box-shadow: 0 4px 14px rgba(0,0,0,0.10);
     }
 
     .group-row-info {
@@ -557,7 +557,7 @@
     .group-row-promo {
       display: block;
       font-size: 0.6rem;
-      color: #8A470F;
+      color: #111111;
       font-family: sans-serif;
       margin-bottom: 2px;
       letter-spacing: 0.3px;
@@ -581,7 +581,7 @@
     .group-row .card-countdown::before {
       content: '倒數';
       font-size: 0.58rem;
-      color: #8A470F;
+      color: #111111;
       font-family: sans-serif;
       font-weight: 700;
       align-self: center;
@@ -591,7 +591,7 @@
     .group-row .card-countdown::after {
       content: '關團';
       font-size: 0.58rem;
-      color: #8A470F;
+      color: #111111;
       font-family: sans-serif;
       align-self: center;
       margin-left: 1px;
@@ -617,8 +617,8 @@
     }
 
     .upcoming-chip {
-      background: rgba(248, 234, 225, 0.5);
-      border: 1px solid rgba(138, 71, 15, 0.18);
+      background: rgba(242, 242, 242, 0.5);
+      border: 1px solid rgba(0, 0, 0, 0.18);
       border-radius: 12px;
       padding: 10px 8px 9px;
       display: flex;
@@ -630,7 +630,7 @@
 
     .upcoming-chip-date {
       font-size: 0.6rem;
-      color: #8A470F;
+      color: #111111;
       font-family: sans-serif;
       font-weight: 700;
       letter-spacing: 0.04em;
@@ -649,9 +649,9 @@
       margin-top: 5px;
       padding: 4px 10px;
       border-radius: 8px;
-      border: 1px solid rgba(95, 98, 78, 0.35);
+      border: 1px solid rgba(0, 0, 0, 0.35);
       background: transparent;
-      color: #5f624e;
+      color: #444444;
       font-size: 0.6rem;
       font-family: sans-serif;
       cursor: pointer;
@@ -659,17 +659,17 @@
       transition: background 0.15s, border-color 0.15s;
     }
 
-    .upcoming-chip-btn:hover { background: rgba(95,98,78,0.08); border-color: rgba(95,98,78,0.6); }
-    .upcoming-chip-btn:active { background: rgba(95,98,78,0.16); }
+    .upcoming-chip-btn:hover { background: rgba(0,0,0,0.08); border-color: rgba(0,0,0,0.6); }
+    .upcoming-chip-btn:active { background: rgba(0,0,0,0.16); }
 
     /* ── 即將截止（< 24h）── */
     .group-row.closing-soon {
-      box-shadow: 0 0 0 1.5px rgba(138, 71, 15, 0.4), 0 4px 18px rgba(138, 71, 15, 0.14);
+      box-shadow: 0 0 0 1.5px rgba(0, 0, 0, 0.4), 0 4px 18px rgba(0, 0, 0, 0.14);
       animation: glow-soon 2s ease-in-out infinite;
     }
     @keyframes glow-soon {
-      0%, 100% { box-shadow: 0 0 0 1.5px rgba(138, 71, 15, 0.4), 0 4px 18px rgba(138, 71, 15, 0.14); }
-      50%       { box-shadow: 0 0 0 1.5px rgba(138, 71, 15, 0.65), 0 6px 24px rgba(138, 71, 15, 0.28); }
+      0%, 100% { box-shadow: 0 0 0 1.5px rgba(0, 0, 0, 0.4), 0 4px 18px rgba(0, 0, 0, 0.14); }
+      50%       { box-shadow: 0 0 0 1.5px rgba(0, 0, 0, 0.65), 0 6px 24px rgba(0, 0, 0, 0.28); }
     }
 
     /* ── 新上架 badge ── */
@@ -696,18 +696,18 @@
 
     /* ── 預備備今天開團 ── */
     .upcoming-chip.open-today {
-      background: rgba(248, 234, 225, 0.85);
-      border-color: rgba(138, 71, 15, 0.35);
+      background: rgba(242, 242, 242, 0.85);
+      border-color: rgba(0, 0, 0, 0.35);
     }
     .upcoming-chip.open-today .upcoming-chip-btn {
       order: -2;
-      background: rgba(248, 230, 215, 0.95);
-      color: #8A470F;
-      border-color: rgba(138, 71, 15, 0.45);
+      background: rgba(238, 238, 238, 0.95);
+      color: #111111;
+      border-color: rgba(0, 0, 0, 0.45);
       font-weight: 700;
     }
     .upcoming-chip.open-today .upcoming-chip-btn:hover {
-      background: rgba(240, 218, 200, 0.95);
+      background: rgba(228, 228, 228, 0.95);
     }
 
     /* Toast */
@@ -716,7 +716,7 @@
       bottom: 80px;
       left: 50%;
       transform: translateX(-50%);
-      background: #5f624e;
+      background: #111111;
       color: #fff;
       padding: 10px 22px;
       border-radius: 20px;
@@ -742,7 +742,7 @@
     .side-btn {
       width: 72px;
       height: 72px;
-      background: #5f624e;
+      background: #111111;
       border: none;
       border-radius: 16px;
       display: flex;
@@ -764,7 +764,7 @@
       white-space: nowrap;
     }
 
-    .side-btn:hover { background: #8A470F; transform: translateY(-2px); }
+    .side-btn:hover { background: #333333; transform: translateY(-2px); }
 
 
     /* ── Game Modal ── */
@@ -781,7 +781,7 @@
     .game-modal.open { display: flex; }
 
     .game-card {
-      background: #fefefd;
+      background: #ffffff;
       border-radius: 16px;
       padding: 28px 22px 24px;
       width: min(380px, 92vw);
@@ -798,14 +798,14 @@
       background: none;
       border: none;
       font-size: 1.1rem;
-      color: #9da6a3;
+      color: #999999;
       cursor: pointer;
     }
 
     .game-title {
       font-family: 'ZCOOL QingKe HuangYou', cursive;
       font-size: 1.4rem;
-      color: #5f624e;
+      color: #444444;
       text-align: center;
       margin-bottom: 4px;
     }
@@ -813,7 +813,7 @@
     .game-desc {
       text-align: center;
       font-size: 0.75rem;
-      color: #9da6a3;
+      color: #999999;
       font-family: sans-serif;
       margin-bottom: 18px;
     }
@@ -890,21 +890,21 @@
       font-size: 1.55rem; color: #2d2d2d; margin-bottom: 3px; text-align: center;
     }
     .hub-subtitle {
-      font-size: 0.72rem; color: #9da6a3; font-family: sans-serif;
+      font-size: 0.72rem; color: #999999; font-family: sans-serif;
       margin-bottom: 6px; text-align: center;
     }
     .hub-card {
       display: flex; align-items: center; gap: 16px;
-      width: 100%; background: #f9f5f0; border-radius: 16px;
+      width: 100%; background: #f8f8f8; border-radius: 16px;
       padding: 18px 20px; cursor: pointer; border: none;
       box-shadow: 0 2px 8px rgba(0,0,0,0.08);
       transition: background 0.15s, transform 0.12s; text-align: left;
     }
-    .hub-card:hover { background: #f0e8df; transform: translateY(-2px); }
+    .hub-card:hover { background: #f0f0f0; transform: translateY(-2px); }
     .hub-emoji { font-size: 2.3rem; }
     .hub-info { display: flex; flex-direction: column; gap: 3px; }
     .hub-name { font-family: 'ZCOOL QingKe HuangYou', cursive; font-size: 1.1rem; color: #2d2d2d; }
-    .hub-desc { font-family: sans-serif; font-size: 0.7rem; color: #9da6a3; }
+    .hub-desc { font-family: sans-serif; font-size: 0.7rem; color: #999999; }
 
     /* ── 刀工大神 Game ── */
     #modal-knife .game-card.knife-card {
@@ -978,7 +978,7 @@
     .dinner-tip {
       text-align: center;
       font-size: 0.7rem;
-      color: #9da6a3;
+      color: #999999;
       font-family: sans-serif;
       margin-bottom: 10px;
     }
@@ -997,8 +997,8 @@
       gap: 3px;
       padding: 8px 3px 6px;
       border-radius: 12px;
-      border: 1.5px solid #e8e4de;
-      background: #fefefd;
+      border: 1.5px solid #e8e8e8;
+      background: #ffffff;
       cursor: pointer;
       font-size: 1.3rem;
       transition: border-color 0.12s, background 0.12s;
@@ -1007,16 +1007,16 @@
     .fridge-item span {
       font-size: 0.54rem;
       font-family: sans-serif;
-      color: #9da6a3;
+      color: #999999;
       line-height: 1.2;
       text-align: center;
     }
 
-    .fridge-item:hover { background: #f5f0e8; border-color: #8A470F; }
+    .fridge-item:hover { background: #f5f0e8; border-color: #111111; }
 
     .fridge-item.selected {
       background: rgba(138,71,15,0.09);
-      border-color: #8A470F;
+      border-color: #111111;
     }
 
     @keyframes fridgePop {
@@ -1038,7 +1038,7 @@
 
     .basket-label {
       font-size: 0.65rem;
-      color: #8A470F;
+      color: #111111;
       font-family: sans-serif;
       font-weight: 700;
       margin-bottom: 5px;
@@ -1053,7 +1053,7 @@
       border-radius: 20px;
       font-size: 0.68rem;
       font-family: sans-serif;
-      color: #5f624e;
+      color: #444444;
     }
 
     /* Cooking loader */
@@ -1108,7 +1108,7 @@
       text-align: center;
       font-size: 0.82rem;
       font-family: sans-serif;
-      color: #8A470F;
+      color: #111111;
       font-weight: 700;
       height: 2.8em;
       display: flex;
@@ -1122,14 +1122,14 @@
     .cook-progress-bar {
       width: 100%;
       height: 5px;
-      background: #e8e4de;
+      background: #e8e8e8;
       border-radius: 3px;
       overflow: hidden;
     }
 
     .cook-progress-fill {
       height: 100%;
-      background: linear-gradient(90deg, #8A470F, #c4a26a);
+      background: linear-gradient(90deg, #111111, #c4a26a);
       border-radius: 3px;
       width: 0%;
       transition: width 0.12s linear;
@@ -1145,7 +1145,7 @@
       padding: 9px 12px;
       background: #f8f4ef;
       border-radius: 10px;
-      border-left: 3px solid #8A470F;
+      border-left: 3px solid #111111;
       font-family: sans-serif;
       font-size: 0.88rem;
       font-weight: 600;
@@ -1157,7 +1157,7 @@
     .cook-action-btn {
       width: 100%;
       padding: 12px;
-      background: #5f624e;
+      background: #444444;
       color: #F8EAE1;
       border: none;
       border-radius: 10px;
@@ -1182,17 +1182,17 @@
     .custom-ing-row input {
       flex: 1;
       padding: 7px 10px;
-      border: 1px solid #e8e4de;
+      border: 1px solid #e8e8e8;
       border-radius: 6px;
       font-size: 0.82rem;
       font-family: sans-serif;
-      background: #EAEAE6;
+      background: #ffffff;
       outline: none;
     }
-    .custom-ing-row input:focus { border-color: #5f624e; }
+    .custom-ing-row input:focus { border-color: #444444; }
     .custom-ing-row button {
       padding: 7px 14px;
-      background: #5f624e;
+      background: #444444;
       color: #fff;
       border: none;
       border-radius: 6px;
@@ -1210,23 +1210,23 @@
     .dish-count-label {
       font-size: 0.72rem;
       font-family: sans-serif;
-      color: #5f624e;
+      color: #444444;
       white-space: nowrap;
     }
     .dish-count-btns { display: flex; gap: 5px; }
     .dish-count-btn {
       padding: 5px 11px;
-      border: 1.5px solid #e8e4de;
+      border: 1.5px solid #e8e8e8;
       border-radius: 20px;
       background: #fff;
-      color: #5f624e;
+      color: #444444;
       font-size: 0.73rem;
       font-family: sans-serif;
       cursor: pointer;
     }
     .dish-count-btn.active {
-      background: #8A470F;
-      border-color: #8A470F;
+      background: #111111;
+      border-color: #111111;
       color: #fff;
       font-weight: 700;
     }
@@ -1237,19 +1237,19 @@
     .recipe-input-row input {
       flex: 1;
       padding: 8px 12px;
-      border: 1px solid #e8e4de;
+      border: 1px solid #e8e8e8;
       border-radius: 6px;
       font-size: 0.85rem;
       font-family: sans-serif;
-      background: #EAEAE6;
+      background: #ffffff;
       outline: none;
     }
 
-    .recipe-input-row input:focus { border-color: #5f624e; }
+    .recipe-input-row input:focus { border-color: #444444; }
 
     .recipe-input-row button, .recipe-search-btn {
       padding: 8px 14px;
-      background: #5f624e;
+      background: #444444;
       color: #fff;
       border: none;
       border-radius: 6px;
@@ -1261,7 +1261,7 @@
     .recipe-search-btn {
       width: 100%;
       padding: 10px;
-      background: #8A470F;
+      background: #111111;
       color: #F8EAE1;
       border-radius: 8px;
       font-size: 0.88rem;
@@ -1276,35 +1276,35 @@
       align-items: center;
       gap: 4px;
       padding: 4px 10px;
-      background: #B1BBBA;
+      background: #1a1a1a;
       border-radius: 20px;
       font-size: 0.75rem;
       font-family: sans-serif;
       color: #3a3a38;
     }
 
-    .ing-tag button { background: none; border: none; font-size: 0.7rem; cursor: pointer; color: #5f624e; padding: 0; line-height: 1; }
+    .ing-tag button { background: none; border: none; font-size: 0.7rem; cursor: pointer; color: #444444; padding: 0; line-height: 1; }
 
     .recipe-results { display: flex; flex-direction: column; gap: 8px; }
 
     .recipe-item {
       padding: 10px 12px;
-      background: #f0ede8;
+      background: #f5f5f5;
       border-radius: 8px;
-      border-left: 3px solid #8A470F;
+      border-left: 3px solid #111111;
     }
 
     .recipe-item-name { font-size: 0.88rem; font-weight: 700; color: #2c2c2c; font-family: sans-serif; }
-    .recipe-item-desc { font-size: 0.75rem; color: #5f624e; font-family: sans-serif; margin-top: 3px; }
-    .recipe-item-ing { font-size: 0.65rem; color: #9da6a3; font-family: sans-serif; margin-top: 3px; }
-    .no-result { text-align: center; font-size: 0.82rem; color: #9da6a3; font-family: sans-serif; padding: 14px 0; }
-    .reel-btn { display: inline-block; margin-top: 7px; padding: 4px 12px; border-radius: 12px; background: #8A470F; color: #F8EAE1; font-size: 0.7rem; font-family: sans-serif; text-decoration: none; }
+    .recipe-item-desc { font-size: 0.75rem; color: #444444; font-family: sans-serif; margin-top: 3px; }
+    .recipe-item-ing { font-size: 0.65rem; color: #999999; font-family: sans-serif; margin-top: 3px; }
+    .no-result { text-align: center; font-size: 0.82rem; color: #999999; font-family: sans-serif; padding: 14px 0; }
+    .reel-btn { display: inline-block; margin-top: 7px; padding: 4px 12px; border-radius: 12px; background: #111111; color: #F8EAE1; font-size: 0.7rem; font-family: sans-serif; text-decoration: none; }
 
     /* Footer */
     .footer {
       margin-top: 8px;
       font-size: 0.65rem;
-      color: #9da6a3;
+      color: #999999;
       letter-spacing: 2px;
       text-transform: uppercase;
       font-family: 'Lora', serif;
@@ -1359,25 +1359,25 @@
     .quiz-progress-bar {
       flex: 1;
       height: 6px;
-      background: #e8e4de;
+      background: #e8e8e8;
       border-radius: 3px;
       overflow: hidden;
     }
     .quiz-progress-fill {
       height: 100%;
-      background: #8A470F;
+      background: #111111;
       border-radius: 3px;
       transition: width 0.4s ease;
     }
     .quiz-progress-text {
       font-size: 0.7rem;
-      color: #9da6a3;
+      color: #999999;
       font-family: sans-serif;
       white-space: nowrap;
     }
     .quiz-score-badge {
       font-size: 0.72rem;
-      color: #8A470F;
+      color: #111111;
       font-family: sans-serif;
       font-weight: 700;
       white-space: nowrap;
@@ -1391,7 +1391,7 @@
     }
     .quiz-ing-label {
       font-size: 0.62rem;
-      color: #9da6a3;
+      color: #999999;
       font-family: sans-serif;
       letter-spacing: 1.5px;
       text-transform: uppercase;
@@ -1405,7 +1405,7 @@
     .quiz-ing-chip {
       padding: 4px 12px;
       background: #fff;
-      border: 1px solid #e8e4de;
+      border: 1px solid #e8e8e8;
       border-radius: 20px;
       font-size: 0.78rem;
       font-family: sans-serif;
@@ -1414,7 +1414,7 @@
     .quiz-question-label {
       text-align: center;
       font-size: 0.72rem;
-      color: #9da6a3;
+      color: #999999;
       font-family: sans-serif;
       margin-bottom: 10px;
     }
@@ -1426,8 +1426,8 @@
     .quiz-choice-btn {
       width: 100%;
       padding: 11px 14px;
-      background: #fefefd;
-      border: 1.5px solid #e8e4de;
+      background: #ffffff;
+      border: 1.5px solid #e8e8e8;
       border-radius: 10px;
       font-size: 0.85rem;
       font-family: sans-serif;
@@ -1438,8 +1438,8 @@
       line-height: 1.35;
     }
     .quiz-choice-btn:hover:not(:disabled) {
-      background: #f0ede8;
-      border-color: #5f624e;
+      background: #f5f5f5;
+      border-color: #444444;
       transform: translateX(3px);
     }
     .quiz-choice-btn.correct {
@@ -1469,7 +1469,7 @@
       width: 100%;
       margin-top: 10px;
       padding: 11px;
-      background: #5f624e;
+      background: #444444;
       color: #F8EAE1;
       border: none;
       border-radius: 10px;
@@ -1494,13 +1494,13 @@
     .quiz-result-score {
       font-size: 3rem;
       font-family: 'Playfair Display', serif;
-      color: #8A470F;
+      color: #111111;
       line-height: 1.1;
     }
-    .quiz-result-denom { font-size: 1.2rem; color: #9da6a3; font-family: sans-serif; }
+    .quiz-result-denom { font-size: 1.2rem; color: #999999; font-family: sans-serif; }
     .quiz-result-msg {
       font-size: 0.88rem;
-      color: #5f624e;
+      color: #444444;
       font-family: 'Lora', serif;
       font-style: italic;
       margin: 10px 0 18px;
@@ -2847,7 +2847,7 @@
 
       <div class="divider"><span class="divider-text">蝦皮好物</span></div>
 
-      <a href="https://collshp.com/jay1102?view=storefront" target="_blank" rel="noopener" class="link-btn" style="background:#8A470F; border-color:#8A470F;">
+      <a href="https://collshp.com/jay1102?view=storefront" target="_blank" rel="noopener" class="link-btn" style="background:#111111; border-color:#111111;">
         <div class="btn-text">
           <span class="btn-title" style="color:#F8EAE1;">蝦皮好物</span>
           <span class="btn-sub" style="color:rgba(248,234,225,0.75);">買過用過，有愛才推薦</span>
@@ -2988,10 +2988,10 @@
         <h3 class="game-title">料理猜猜樂</h3>
         <p class="game-desc">看食材線索，猜出是哪道菜！</p>
         <div style="text-align:center;font-size:3.2rem;margin:16px 0 10px;">🧠🍽️</div>
-        <p style="text-align:center;font-size:0.78rem;color:#9da6a3;font-family:sans-serif;margin-bottom:16px;">全部從微絜的真實料理食譜出題</p>
+        <p style="text-align:center;font-size:0.78rem;color:#999999;font-family:sans-serif;margin-bottom:16px;">全部從微絜的真實料理食譜出題</p>
         <div class="quiz-start-choices">
           <button class="cook-action-btn" onclick="startQuiz(5)">5 題挑戰</button>
-          <button class="cook-action-btn" onclick="startQuiz(10)" style="background:#8A470F;">10 題挑戰</button>
+          <button class="cook-action-btn" onclick="startQuiz(10)" style="background:#111111;">10 題挑戰</button>
         </div>
       </div>
 
@@ -3024,7 +3024,7 @@
           <p class="quiz-result-msg" id="quizResultMsg"></p>
         </div>
         <div class="quiz-result-btns">
-          <button class="cook-action-btn" onclick="startQuiz(quizTotal)" style="background:#8A470F;">再挑戰一次</button>
+          <button class="cook-action-btn" onclick="startQuiz(quizTotal)" style="background:#111111;">再挑戰一次</button>
           <button class="cook-action-btn" onclick="showQuizScreen('start')">換題數</button>
         </div>
       </div>
@@ -3050,7 +3050,7 @@
           <h3 style="color:#fff;font-family:'ZCOOL QingKe HuangYou',cursive;font-size:1.55rem;margin-bottom:5px;">切菜大師</h3>
           <p style="color:#ccd;font-family:sans-serif;font-size:0.78rem;text-align:center;margin-bottom:2px;">滑動切蔬菜得分，30秒倒計時</p>
           <p style="color:#ff8a80;font-family:sans-serif;font-size:0.75rem;margin-bottom:18px;">💣 切到炸彈扣一條命！</p>
-          <button class="cook-action-btn" onclick="startSliceGame()" style="background:#8A470F;width:170px;margin:0;">開始挑戰</button>
+          <button class="cook-action-btn" onclick="startSliceGame()" style="background:#111111;width:170px;margin:0;">開始挑戰</button>
           <div id="sliceLeaderboard" style="margin-top:14px;width:100%;max-width:260px;"></div>
         </div>
         <!-- Game over screen -->
@@ -3061,10 +3061,10 @@
             <input type="text" id="sliceNameInput" placeholder="輸入 IG 帳號上榜" maxlength="20"
               style="flex:1;padding:8px 10px;border-radius:8px;border:none;font-size:0.85rem;font-family:sans-serif;outline:none;" />
             <button id="sliceSaveBtn" onclick="saveSliceScore()"
-              style="padding:8px 12px;background:#8A470F;color:#fff;border:none;border-radius:8px;font-family:sans-serif;cursor:pointer;white-space:nowrap;">上榜</button>
+              style="padding:8px 12px;background:#111111;color:#fff;border:none;border-radius:8px;font-family:sans-serif;cursor:pointer;white-space:nowrap;">上榜</button>
           </div>
           <div id="sliceLeaderboardOver" style="width:100%;max-width:260px;margin-bottom:14px;"></div>
-          <button class="cook-action-btn" onclick="startSliceGame()" style="background:#5f624e;width:160px;margin:0;">再玩一次</button>
+          <button class="cook-action-btn" onclick="startSliceGame()" style="background:#444444;width:160px;margin:0;">再玩一次</button>
         </div>
       </div>
     </div>
@@ -3122,7 +3122,7 @@
           <h3 style="color:#fff;font-family:'ZCOOL QingKe HuangYou',cursive;font-size:1.55rem;margin-bottom:5px;">刀工大神</h3>
           <p style="color:#ccd;font-family:sans-serif;font-size:0.78rem;text-align:center;margin-bottom:4px;">看準刀子位置按下切割小黃瓜，30秒切最多刀！</p>
           <p style="color:#ff8a80;font-family:sans-serif;font-size:0.75rem;margin-bottom:18px;">⚠️ 切到重複的地方就失敗！</p>
-          <button class="cook-action-btn" onclick="startKnifeGame()" style="background:#8A470F;width:170px;margin:0;">開始挑戰</button>
+          <button class="cook-action-btn" onclick="startKnifeGame()" style="background:#111111;width:170px;margin:0;">開始挑戰</button>
           <div id="knifeLeaderboard" style="margin-top:14px;width:100%;max-width:260px;"></div>
         </div>
         <!-- Game over screen -->
@@ -3133,10 +3133,10 @@
             <input type="text" id="knifeNameInput" placeholder="輸入 IG 帳號上榜" maxlength="20"
               style="flex:1;padding:8px 10px;border-radius:8px;border:none;font-size:0.85rem;font-family:sans-serif;outline:none;" />
             <button id="knifeSaveBtn" onclick="saveKnifeScore()"
-              style="padding:8px 12px;background:#8A470F;color:#fff;border:none;border-radius:8px;font-family:sans-serif;cursor:pointer;white-space:nowrap;">上榜</button>
+              style="padding:8px 12px;background:#111111;color:#fff;border:none;border-radius:8px;font-family:sans-serif;cursor:pointer;white-space:nowrap;">上榜</button>
           </div>
           <div id="knifeLeaderboardOver" style="width:100%;max-width:260px;margin-bottom:14px;"></div>
-          <button class="cook-action-btn" onclick="startKnifeGame()" style="background:#5f624e;width:160px;margin:0;">再玩一次</button>
+          <button class="cook-action-btn" onclick="startKnifeGame()" style="background:#444444;width:160px;margin:0;">再玩一次</button>
         </div>
       </div>
     </div>
@@ -3159,7 +3159,7 @@
           <h3 style="color:#fff;font-family:'ZCOOL QingKe HuangYou',cursive;font-size:1.55rem;margin-bottom:5px;">接菜大賽</h3>
           <p style="color:#ccd;font-family:sans-serif;font-size:0.78rem;text-align:center;margin-bottom:4px;">左右滑動接住台菜，30秒倒計時</p>
           <p style="color:#ff8a80;font-family:sans-serif;font-size:0.75rem;margin-bottom:18px;">💔 掉落 3 道菜就結束！</p>
-          <button class="cook-action-btn" onclick="startCatchGame()" style="background:#8A470F;width:170px;margin:0;">開始接菜</button>
+          <button class="cook-action-btn" onclick="startCatchGame()" style="background:#111111;width:170px;margin:0;">開始接菜</button>
           <div id="catchLeaderboard" style="margin-top:14px;width:100%;max-width:260px;"></div>
         </div>
         <!-- Game over screen -->
@@ -3170,10 +3170,10 @@
             <input type="text" id="catchNameInput" placeholder="輸入 IG 帳號上榜" maxlength="20"
               style="flex:1;padding:8px 10px;border-radius:8px;border:none;font-size:0.85rem;font-family:sans-serif;outline:none;" />
             <button id="catchSaveBtn" onclick="saveCatchScore()"
-              style="padding:8px 12px;background:#8A470F;color:#fff;border:none;border-radius:8px;font-family:sans-serif;cursor:pointer;white-space:nowrap;">上榜</button>
+              style="padding:8px 12px;background:#111111;color:#fff;border:none;border-radius:8px;font-family:sans-serif;cursor:pointer;white-space:nowrap;">上榜</button>
           </div>
           <div id="catchLeaderboardOver" style="width:100%;max-width:260px;margin-bottom:14px;"></div>
-          <button class="cook-action-btn" onclick="startCatchGame()" style="background:#5f624e;width:160px;margin:0;">再玩一次</button>
+          <button class="cook-action-btn" onclick="startCatchGame()" style="background:#444444;width:160px;margin:0;">再玩一次</button>
         </div>
       </div>
     </div>
