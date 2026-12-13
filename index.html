@@ -57,7 +57,7 @@
       width: 36px;
       height: 36px;
       border-radius: 50%;
-      border: 2px solid #111111;
+      border: 2px solid #333333;
       background-image: url('vatar.jpg.jpg');
       background-size: 110%;
       background-position: 50% 38%;
@@ -92,7 +92,7 @@
       display: flex;
       align-items: center;
       gap: 5px;
-      background: #111111;
+      background: #555555;
       color: #fff;
       border: none;
       border-radius: 20px;
@@ -136,7 +136,7 @@
       height: 82px;
       border-radius: 50%;
       padding: 2px;
-      background: #111111;
+      background: #333333;
     }
 
     .avatar {
@@ -276,7 +276,7 @@
       width: 36px;
       height: 36px;
       border-radius: 4px;
-      background: #111111;
+      background: #555555;
       display: flex;
       align-items: center;
       justify-content: center;
@@ -436,7 +436,7 @@
       display: flex;
       flex-direction: column;
       align-items: center;
-      background: #1a1a1a;
+      background: #585858;
       border-radius: 5px;
       padding: 5px 2px 4px;
       min-width: 0;
@@ -468,9 +468,9 @@
       align-items: center;
       gap: 12px;
       padding: 10px 12px;
-      background: #1a1a1a;
+      background: #585858;
       border-radius: 8px;
-      border: 1px solid #1a1a1a;
+      border: 1px solid #585858;
       text-decoration: none;
       transition: background 0.15s ease;
     }
@@ -557,7 +557,7 @@
     .group-row-promo {
       display: block;
       font-size: 0.6rem;
-      color: #888888;
+      color: #9B6245;
       font-family: sans-serif;
       margin-bottom: 2px;
       letter-spacing: 0.3px;
@@ -716,7 +716,7 @@
       bottom: 80px;
       left: 50%;
       transform: translateX(-50%);
-      background: #111111;
+      background: #555555;
       color: #fff;
       padding: 10px 22px;
       border-radius: 20px;
@@ -742,7 +742,7 @@
     .side-btn {
       width: 72px;
       height: 72px;
-      background: #111111;
+      background: #555555;
       border: none;
       border-radius: 16px;
       display: flex;
@@ -765,6 +765,7 @@
     }
 
     .side-btn:hover { background: #333333; transform: translateY(-2px); }
+
 
 
     /* ── Game Modal ── */
@@ -1276,7 +1277,7 @@
       align-items: center;
       gap: 4px;
       padding: 4px 10px;
-      background: #1a1a1a;
+      background: #585858;
       border-radius: 20px;
       font-size: 0.75rem;
       font-family: sans-serif;
@@ -4528,7 +4529,7 @@
       ctx.beginPath(); ctx.ellipse(cx, wokY + 5, 48, 10, 0, 0, Math.PI * 2); ctx.fill();
       // Wok — outer rim (dark steel)
       const wokRimGrad = ctx.createLinearGradient(cx - 48, wokY - 14, cx + 48, wokY + 14);
-      wokRimGrad.addColorStop(0, '#2a2a2a'); wokRimGrad.addColorStop(0.5, '#444'); wokRimGrad.addColorStop(1, '#1a1a1a');
+      wokRimGrad.addColorStop(0, '#2a2a2a'); wokRimGrad.addColorStop(0.5, '#444'); wokRimGrad.addColorStop(1, '#585858');
       ctx.fillStyle = wokRimGrad;
       ctx.beginPath(); ctx.ellipse(cx, wokY, 48, 15, 0, 0, Math.PI * 2); ctx.fill();
       // Wok — inner bowl (dark concave)
