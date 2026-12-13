@@ -742,8 +742,8 @@
     .side-btn {
       width: 72px;
       height: 72px;
-      background: #555555;
-      border: none;
+      background: transparent;
+      border: 1.5px solid #c8c8c8;
       border-radius: 16px;
       display: flex;
       flex-direction: column;
@@ -751,20 +751,20 @@
       justify-content: center;
       gap: 4px;
       cursor: pointer;
-      box-shadow: 0 3px 10px rgba(0,0,0,0.15);
-      transition: background 0.15s, transform 0.12s;
+      box-shadow: none;
+      transition: border-color 0.15s, background 0.15s, transform 0.12s;
       line-height: 1;
     }
     .side-btn .side-icon { font-size: 1.5rem; }
     .side-btn .side-label {
       font-size: 0.6rem;
-      color: #F8EAE1;
+      color: #555555;
       font-family: 'Noto Sans TC', sans-serif;
       letter-spacing: 0.03em;
       white-space: nowrap;
     }
 
-    .side-btn:hover { background: #333333; transform: translateY(-2px); }
+    .side-btn:hover { background: rgba(0,0,0,0.04); border-color: #888888; transform: translateY(-2px); }
 
 
 
